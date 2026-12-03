@@ -1,0 +1,16 @@
+
+body {
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  color: #000000;
+  background-color: #e8cb8b;
+}
+
+h1 {
+  color: #ffff00;
+  font-size: 32px;
+}
+
+#player {
+  font-size: 40px;
+}
