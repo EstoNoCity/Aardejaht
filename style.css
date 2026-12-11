@@ -14,3 +14,28 @@ h1 {
 #player {
   font-size: 40px;
 }
+
+#board {
+  display: inline-grid;
+  gap: 5px;
+  padding: 10px;
+  background-color: #241f36;
+  border-radius: 12px;
+}
+
+/* Üks ruut */
+.cell {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  background-color: #665040;
+  border-radius: 4px;
+}
+
+/* Sein */
+.wall {
+  background-color: #371b01;
+}
